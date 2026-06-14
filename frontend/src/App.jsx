@@ -11,6 +11,11 @@ import Broadcast     from './pages/superadmin/Broadcast'
 import ClientLayout   from './components/layout/ClientLayout'
 import ClientDashboard from './pages/client/Dashboard'
 import ClientPatients  from './pages/client/Patients'
+import ClientAppointments from './pages/client/Appointments'
+import ClientMessages from './pages/client/Messages'
+import ClientBroadcast from './pages/client/Broadcast'
+import ClientSettings from './pages/client/ClientSettings'
+import ClientSupport from './pages/client/Support'
 import ProtectedRoute from './components/ProtectedRoute'
 import AdminLayout   from './components/layout/AdminLayout'
 import { colors }    from './styles/theme'
@@ -55,11 +60,11 @@ export default function App() {
       {/* Client Routes */}
       <Route path="/client/dashboard"    element={<ProtectedRoute><ClientDashboard /></ProtectedRoute>} />
       <Route path="/client/patients"     element={<ProtectedRoute><ClientPatients /></ProtectedRoute>} />
-      <Route path="/client/appointments" element={<ProtectedRoute><ClientPlaceholder title="Appointments" /></ProtectedRoute>} />
-      <Route path="/client/messages"     element={<ProtectedRoute><ClientPlaceholder title="Messages" /></ProtectedRoute>} />
-      <Route path="/client/broadcast"    element={<ProtectedRoute><ClientPlaceholder title="Broadcast" /></ProtectedRoute>} />
-      <Route path="/client/settings"     element={<ProtectedRoute><ClientPlaceholder title="Settings" /></ProtectedRoute>} />
-      <Route path="/client/support"      element={<ProtectedRoute><ClientPlaceholder title="Support" /></ProtectedRoute>} />
+      <Route path="/client/appointments" element={<ProtectedRoute><ClientAppointments /></ProtectedRoute>} />
+      <Route path="/client/messages"     element={<ProtectedRoute><ClientMessages /></ProtectedRoute>} />
+      <Route path="/client/broadcast"    element={<ProtectedRoute><ClientBroadcast /></ProtectedRoute>} />
+      <Route path="/client/settings"     element={<ProtectedRoute><ClientSettings /></ProtectedRoute>} />
+      <Route path="/client/support"      element={<ProtectedRoute><ClientSupport /></ProtectedRoute>} />
     </Routes>
   )
 }
